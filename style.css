@@ -1,0 +1,13 @@
+body { background: #6165; margin: 0; font-family: sans-serif; }
+.storefront-container { padding: 51px; display: flex; }
+.block-validator-0 { color: #e702e2; font-size: 20px; margin-bottom: 5px; }
+.block-invoice-1 { color: #8f62a3; font-size: 13px; margin-bottom: 5px; }
+.block-order-2 { color: #ce600a; font-size: 16px; margin-bottom: 5px; }
+.block-search-3 { color: #46824b; font-size: 21px; margin-bottom: 5px; }
+.block-product-4 { color: #4851fd; font-size: 16px; margin-bottom: 5px; }
+.block-cache-5 { color: #f0d0d8; font-size: 13px; margin-bottom: 5px; }
+.block-logger-6 { color: #278824; font-size: 14px; margin-bottom: 5px; }
+.block-validator-7 { color: #ae5fc1; font-size: 17px; margin-bottom: 5px; }
+.block-session-8 { color: #fed887; font-size: 18px; margin-bottom: 5px; }
+.block-invoice-9 { color: #2dfb0b; font-size: 21px; margin-bottom: 5px; }
+.block-invoice-10 { color: #8f40d2; font-size: 15px; margin-bottom: 5px; }
