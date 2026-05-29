@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderdetch",
+        "uuid": 46597500,
+        "checksum": "490jia"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
